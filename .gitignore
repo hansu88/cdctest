@@ -35,3 +35,13 @@ out/
 
 ### VS Code ###
 .vscode/
+
+*.log
+application.properties
+application.yml
+.env
+/data/
+/logs/
+/.DS_Store
+Thumbs.db
+
